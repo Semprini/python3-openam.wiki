@@ -15,5 +15,13 @@
 ## Token Validation
 * Validate token
 
-# Road Map
+## Identity Management
+* Create identity
+* Delete identity
+* Change password
 
+# Road Map
+## Session Information
+## Realm API
+## Identity Management
+* Update identity
